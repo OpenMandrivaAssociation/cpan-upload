@@ -1,10 +1,10 @@
 Name:       cpan-upload
 Version:    2.2
-Release:    7
+Release:    8
 Summary:    Upload one or more files to CPAN, using PAUSE
 License:    GPL or Artistic
 Group:      Development/Perl
-URL:        https://search.cpan.org/CPAN/authors/id/N/NE/NEILB/scripts
+URL:        https://metacpan.org/dist/App-CPAN-Uploader
 Source:     http://search.cpan.org/CPAN/authors/id/N/NE/NEILB/scripts/%{name}-%{version}.tar.gz
 BuildRequires:	make
 BuildRequires:  perl-devel
